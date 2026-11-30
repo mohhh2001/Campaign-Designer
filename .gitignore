@@ -1,0 +1,36 @@
+# ETPrime Creative Agent — what NOT to save to GitHub
+
+# Brand references and campaign material (large, confidential; Level 3 PDF exceeds GitHub's 100 MB limit)
+references/
+
+# Contact sheets made from ET campaign videos (campaign assets)
+.claude/skills/etprime-creative-director/contact-sheets/
+
+# Studio job folders (real, possibly unreleased briefs)
+studio-jobs/
+
+# Exports and large media
+*.gif
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.zip
+*.psd
+*.ai
+*.fig
+*.pdf
+*.png
+*.jpg
+*.jpeg
+
+# Credentials and personal settings
+.env
+.env.*
+*.key
+*.pem
+*.p12
+.claude/settings.local.json
+
+# macOS clutter
+.DS_Store
