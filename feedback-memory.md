@@ -20,3 +20,4 @@ Reusable rules learned from the designer's feedback. Read before every creative 
 
 ## Process and collaboration
 - When the designer edits copy or the logo directly in Figma, treat that version as approved.  (2026-11-30, Black Friday creative)
+- After changing agent rules, skills or memory, commit the change locally with a short summary, then ask the designer to click Push origin in GitHub Desktop.  (2026-11-30, GitHub setup)
