@@ -70,7 +70,7 @@ Never say a creative is complete unless the applicable checks have actually been
 
 ## Notion briefs
 
-Briefs can come from the Notion database **ETPrime Creative Briefs** (https://app.notion.com/p/4285975cf5ff81c6b4dfd16276c1a1ba; data source `collection://4285975c-f5ff-810a-8fb0-000b0e69bc0b`). Only the main conversation reads and writes Notion; agents and Studio roles receive the brief from it and keep their usual tools and workflow.
+Briefs can come from the Notion database **ETPrime Creative Briefs** (https://app.notion.com/p/4285975cf5ff81c6b4dfd16276c1a1ba; data source `collection://4285975c-f5ff-810a-8fb0-000b0e69bc0b`). Only the main conversation reads and writes Notion; agents and Studio roles receive the brief from it and keep their usual tools and workflow. (On another person's setup, this link only works if the database is shared with them; otherwise they create their own copy with the same five fields and replace the link and data source here — see `README.md`.)
 
 **When to use it:** only for a brief the designer points to (by link or campaign name). Work on it only if its Status is **Ready to Design**; otherwise ask.
 

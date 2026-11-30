@@ -2,21 +2,21 @@
 
 Five first-party ET campaign motion creatives. They are **primary references** for how ET campaigns look and move. Use them to extract design principles and motion techniques for **original** ETPrime campaigns. **Never treat them as templates**: do not reproduce their compositions, objects, layouts or copy.
 
-## Files (exact paths — never move, rename or overwrite)
+## Files (paths relative to the project folder — never move, rename or overwrite)
 
-Workspace copies (use these):
+These videos are **not stored in GitHub** (ET brand material). They come in the ET reference pack, placed in the project's `references/` folder (see `README.md`). If they're missing, say so; don't guess their content beyond this analysis.
 
 | Video | Path | Length | Size |
 |---|---|---|---|
-| et | `/Users/mohini.oza/Desktop/ETPrime Creatives/references/ET-Campaign-Framework/et.mp4` | 4.03 s | 1080 × 1920 |
-| ends soon | `/Users/mohini.oza/Desktop/ETPrime Creatives/references/ET-Campaign-Framework/ends soon.mp4` | 4.03 s | 2160 × 3840 |
-| INAPP | `/Users/mohini.oza/Desktop/ETPrime Creatives/references/ET-Campaign-Framework/INAPP.mp4` | 8.03 s | 2160 × 3840 |
-| inapp (1) | `/Users/mohini.oza/Desktop/ETPrime Creatives/references/ET-Campaign-Framework/inapp (1).mp4` | 8.03 s | 2160 × 3840 |
-| inapp (2) | `/Users/mohini.oza/Desktop/ETPrime Creatives/references/ET-Campaign-Framework/inapp (2).mp4` | 8.03 s | 2160 × 3840 |
+| et | `references/ET-Campaign-Framework/et.mp4` | 4.03 s | 1080 × 1920 |
+| ends soon | `references/ET-Campaign-Framework/ends soon.mp4` | 4.03 s | 2160 × 3840 |
+| INAPP | `references/ET-Campaign-Framework/INAPP.mp4` | 8.03 s | 2160 × 3840 |
+| inapp (1) | `references/ET-Campaign-Framework/inapp (1).mp4` | 8.03 s | 2160 × 3840 |
+| inapp (2) | `references/ET-Campaign-Framework/inapp (2).mp4` | 8.03 s | 2160 × 3840 |
 
-The user's uploaded copies in `/Users/mohini.oza/Desktop/gif/` (same five filenames) were verified **byte-identical** to the workspace copies (matching SHA-256 hashes, checked 30 Nov 2026). Either set may be used; the workspace set is canonical.
+The originally uploaded copies were verified **byte-identical** to these files (matching SHA-256 hashes, checked 30 Nov 2026).
 
-Contact sheets (16 frames evenly sampled across each video) are in `contact-sheets/` next to this file: `et_contact-sheet.png`, `ends-soon_contact-sheet.png`, `INAPP_contact-sheet.png`, `inapp-1_contact-sheet.png`, `inapp-2_contact-sheet.png`. Look at a sheet first; open the video itself when the motion detail matters.
+Contact sheets (16 frames evenly sampled across each video) live in `contact-sheets/` next to this file. They are also **not stored in GitHub** and come with the reference pack; if they're missing, open the videos instead. Files: `et_contact-sheet.png`, `ends-soon_contact-sheet.png`, `INAPP_contact-sheet.png`, `inapp-1_contact-sheet.png`, `inapp-2_contact-sheet.png`. Look at a sheet first; open the video itself when the motion detail matters.
 
 ## How the analysis was made — and its limits
 
