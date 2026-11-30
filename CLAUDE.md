@@ -94,7 +94,7 @@ Missing or unclear copy, offer, CTA, size or Figma link is a Creative Blocker: a
 - `references/ET-Visual-Brand-System/` — six visual brand-system image references from the original GPT knowledge upload.
 - `references/ET-Campaign-Framework/*.mp4` — five first-party ET motion references (analysed in the skill's `motion-references.md`).
 - `.claude/skills/etprime-creative-director/` — the shared ET brand and design rules skill, used by every agent.
-- `.claude/agents/etprime-creative-director.md` — the single Creative Director agent; handles ordinary campaign requests.
+- `.claude/agents/campaign-designer.md` — the single Campaign Designer agent; handles ordinary campaign requests.
 - `.claude/skills/et-studio/` + `.claude/agents/et-*.md` — the opt-in **ET Creative Studio** (multi-role team). Start it with `/et-studio` (auto) or `/et-studio manual: <roles> — <brief>`.
 - `studio-jobs/` — one working folder per Studio job (brief, research, direction, build log, QA report, decisions).
 - `feedback-memory.md` — the persistent feedback memory (reusable rules from the designer's feedback).

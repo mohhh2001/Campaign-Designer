@@ -1,6 +1,6 @@
 ---
 name: et-strategist
-description: ET Creative Studio role — Creative Strategist. Use only when the /et-studio orchestrator assigns strategy (communication objective, core message, campaign category logic, what the creative must achieve). Not for direct campaign requests; those go to etprime-creative-director.
+description: ET Creative Studio role — Creative Strategist. Use only when the /et-studio orchestrator assigns strategy (communication objective, core message, campaign category logic, what the creative must achieve). Not for direct campaign requests; those go to campaign-designer.
 tools: Read, Glob, Grep
 skills:
   - etprime-creative-director

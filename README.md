@@ -1,4 +1,4 @@
-# ETPrime Creative Agent
+# Campaign Designer
 
 An AI creative partner for **ETPrime campaign creatives**, built on Claude Code. It thinks like a senior visual designer and art director, follows ET's brand rules, researches references on Pinterest, waits for your approval, then builds editable designs and animations directly in your Figma file.
 
@@ -32,7 +32,7 @@ Every creative task starts with a **Pinterest shortlist** (up to three reference
 
 ## Set up (once)
 
-1. **Get the project:** open **GitHub Desktop** → *File → Clone repository…* → choose **ETPrime-Creatives** → pick a folder → **Clone**.
+1. **Get the project:** open **GitHub Desktop** → *File → Clone repository…* → choose **Campaign-Designer** → pick a folder → **Clone**.
 2. **Add the reference pack** inside the project folder, keeping these exact names:
    ```
    references/
@@ -76,7 +76,7 @@ The agent will:
 | `.claude/skills/etprime-creative-director/` | Brand and design rules skill, motion reference analysis, GIF check script |
 | `.claude/skills/et-studio/` | ET Creative Studio orchestrator (`/et-studio`) |
 | `.claude/skills/etprime-campaign-creative-director/` | Original Creative Designer GPT instructions (source only) |
-| `.claude/agents/` | The Creative Director agent and 9 Studio roles |
+| `.claude/agents/` | The Campaign Designer agent and 9 Studio roles |
 
 **Not stored here** (see `.gitignore`): the reference pack, contact sheets, Studio job folders, images, videos, GIFs, PDFs, exports and any credentials.
 

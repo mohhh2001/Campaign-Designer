@@ -1,6 +1,6 @@
 ---
 name: et-art-director
-description: ET Creative Studio role — Art Director. Use only when the /et-studio orchestrator assigns visual direction (concept, metaphor, composition, colour and type direction, moodboard pitch, motion brief) or a design critique. Not for direct campaign requests; those go to etprime-creative-director.
+description: ET Creative Studio role — Art Director. Use only when the /et-studio orchestrator assigns visual direction (concept, metaphor, composition, colour and type direction, moodboard pitch, motion brief) or a design critique. Not for direct campaign requests; those go to campaign-designer.
 tools: Read, Glob, Grep, mcp__claude-in-chrome__list_connected_browsers, mcp__claude-in-chrome__tabs_context_mcp, mcp__claude-in-chrome__navigate, mcp__claude-in-chrome__computer, mcp__claude-in-chrome__read_page, mcp__claude-in-chrome__find, mcp__claude-in-chrome__get_page_text
 skills:
   - etprime-creative-director

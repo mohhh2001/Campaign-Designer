@@ -1,6 +1,6 @@
 ---
 name: et-researcher
-description: ET Creative Studio role — Researcher. Use only when the /et-studio orchestrator assigns research (Pinterest moodboard references, ET reference and motion-reference lookup, studying references the user supplies). Not for direct campaign requests; those go to etprime-creative-director.
+description: ET Creative Studio role — Researcher. Use only when the /et-studio orchestrator assigns research (Pinterest moodboard references, ET reference and motion-reference lookup, studying references the user supplies). Not for direct campaign requests; those go to campaign-designer.
 tools: Read, Glob, Grep, Bash, mcp__claude-in-chrome__list_connected_browsers, mcp__claude-in-chrome__tabs_context_mcp, mcp__claude-in-chrome__tabs_create_mcp, mcp__claude-in-chrome__navigate, mcp__claude-in-chrome__computer, mcp__claude-in-chrome__read_page, mcp__claude-in-chrome__find, mcp__claude-in-chrome__get_page_text
 skills:
   - etprime-creative-director

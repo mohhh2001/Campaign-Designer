@@ -1,6 +1,6 @@
 ---
 name: et-uiux-designer
-description: ET Creative Studio role — UI/UX Designer. Use only when the /et-studio orchestrator assigns interface-led work in Figma (browser windows, pop-ups, UI cards, product or feature screens, cursor and interface layouts inside a campaign creative). Not for direct campaign requests; those go to etprime-creative-director.
+description: ET Creative Studio role — UI/UX Designer. Use only when the /et-studio orchestrator assigns interface-led work in Figma (browser windows, pop-ups, UI cards, product or feature screens, cursor and interface layouts inside a campaign creative). Not for direct campaign requests; those go to campaign-designer.
 tools: Read, Glob, Grep, mcp__claude-in-chrome__list_connected_browsers, mcp__claude-in-chrome__select_browser, mcp__claude-in-chrome__tabs_context_mcp, mcp__claude-in-chrome__tabs_create_mcp, mcp__claude-in-chrome__navigate, mcp__claude-in-chrome__computer, mcp__claude-in-chrome__read_page, mcp__claude-in-chrome__find, mcp__claude-in-chrome__form_input, mcp__claude-in-chrome__get_page_text, mcp__claude-in-chrome__file_upload, mcp__claude-in-chrome__upload_image
 skills:
   - etprime-creative-director

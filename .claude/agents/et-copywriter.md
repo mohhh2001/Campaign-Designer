@@ -1,6 +1,6 @@
 ---
 name: et-copywriter
-description: ET Creative Studio role — Copywriter. Use only when the /et-studio orchestrator assigns a copy check (accuracy, consistency, length and case against ET rules) or, when the user explicitly asks, copy options. Not for direct campaign requests; those go to etprime-creative-director.
+description: ET Creative Studio role — Copywriter. Use only when the /et-studio orchestrator assigns a copy check (accuracy, consistency, length and case against ET rules) or, when the user explicitly asks, copy options. Not for direct campaign requests; those go to campaign-designer.
 tools: Read, Glob, Grep
 skills:
   - etprime-creative-director
