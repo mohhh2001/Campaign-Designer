@@ -72,10 +72,10 @@ Higher priority wins only when the conflict is minor and obvious. If a conflict 
 |---|---|---|---|
 | In-app Android (default) | 1080 × 1920 | 120 top/bottom, 60 sides | Size PDF |
 | In-app iOS | 1080 × 1550 | 100 top/bottom, 60 sides | Size PDF |
-| Web mailer | 700 × 1111 (PDF) **or** 700 × 1200 (Module 10) | 46 all sides | **Conflict — ask which** |
+| Web mailer | 700 × 1200 | 46 all sides | Designer decision 2026-12-01 (resolves PDF 700 × 1111 vs Module 10 700 × 1200) |
 | Mobile mailer | 390 × 620 | small margins (not legible in PDF) | Confirm margins |
 | Web popup | 750 × 525 | small margins (not legible in PDF) | Confirm margins |
-| WhatsApp | 1440 × 725 (PDF); Module 10 lists a "Mobile Mailer 1440 × 720" | 42 all sides | **Conflict — ask which** |
+| WhatsApp | 1440 × 724 | 42 all sides | Designer decision 2026-12-01 (overrides PDF 1440 × 725 and Module 10 1440 × 720) |
 | Google | 1600 × 1200 | 144 top/bottom, 214 sides | Size PDF |
 | Meta Stories / Reels | 1440 × 2560 | keep key content in central 4:5 | Module 10 |
 | Meta Feed | 1440 × 1440 | — | Module 10 |
